@@ -1,7 +1,7 @@
 # Vaillant vSMART NG (Next-Gen) — manual compatibility distribution
 
 > [!IMPORTANT]
-> **Install from a tagged [GitHub release](https://github.com/LEOSCHUMY/home-assistant-vaillant-vsmart-NG-manual/releases).** The manual package for version 0.2.1 uses the published library `vaillant-netatmo-api-ng==0.4.0`. Use the source archive attached to the release tag for installation.
+> Install only a [published manual release](https://github.com/LEOSCHUMY/home-assistant-vaillant-vsmart-NG-manual/releases). The default branch may contain unreleased changes.
 
 For new installations, use the **recommended [HACS/Marketplace version](https://github.com/LEOSCHUMY/home-assistant-vaillant-vsmart-NG)** with domain `vaillant_vsmart_ng`.
 
@@ -22,11 +22,13 @@ This repository is **not a second HACS catalog entry** and does not transfer exi
 - Confirm the existing domain is `vaillant_vsmart` and record its integration/library versions and entity IDs.
 - Keep the existing Home Assistant integration entry; do not delete it or add a replacement entry merely to update files.
 - For a working system, retain a restorable HA backup and a copy of the existing component outside `custom_components`.
-- Read the release notes and verify the manual release's library requirement before proceeding.
+- Read the release notes before proceeding. Version 0.2.2 requires `vaillant-netatmo-api-ng==0.4.0`.
 
 **If Marketplace/HACS currently manages this directory:** file replacement alone does not transfer update ownership. Do not use a delete-and-uninstall action that removes the existing configuration. Do not use the old repository's install/update/uninstall controls to manage the manually replaced copy. A supported management-transfer procedure has not been validated; the historical [migration report](https://github.com/LEOSCHUMY/home-assistant-vaillant-vsmart-NG/blob/hacs/MIGRATION.md) describes an experimental workaround, not a general recommendation. Do not assume this repository makes that transfer automatic.
 
 ## Manual update procedure for a published release
+
+These steps describe the intended released package. They are not an instruction to install the current development export.
 
 1. Download a specific **published release** from this manual repository, read its notes, and verify it contains `custom_components/vaillant_vsmart/` with a published library requirement.
 2. Stop Home Assistant. Preserve the existing component copy outside the active `custom_components` directory.
@@ -47,13 +49,13 @@ If the integration fails to load or identifiers change unexpectedly, stop Home A
 
 The two variants pass the same coordinator/entity regression tests and packaging checks on minimum/current HA. On the secondary HA 2026.11.1 installation, the **new-domain** candidate was configured beside original 0.11.2: both climate entities were available, each integration retained 19 entities and 2 separate devices, original files were unchanged, and the two library classes were distinct.
 
-On a later clean installation of the new-domain candidate, Home Assistant detected four scheduled heating transitions at the first eligible poll. An in-place upgrade of an existing `vaillant_vsmart` installation and its rollback were not field-tested for version 0.2.1. See the main project's [test report](https://github.com/LEOSCHUMY/home-assistant-vaillant-vsmart-NG/blob/hacs/docs/COEXISTENCE_TEST.md).
+That observation is not a test of a compatible-domain upgrade. Prolonged polling, new ON/OFF transitions, the compatible update from library 0.2.0 to the new namespace, and rollback were not field-tested. See the main project's [test report](https://github.com/LEOSCHUMY/home-assistant-vaillant-vsmart-NG/blob/hacs/docs/COEXISTENCE_TEST.md).
 
 ## Generated provenance
 
-- Source base commit: [89863cd30680d6e31ed239510520f1a9d9cc5c8a](https://github.com/LEOSCHUMY/home-assistant-vaillant-vsmart-NG/commit/89863cd30680d6e31ed239510520f1a9d9cc5c8a).
+- Source base commit: [46d03391a09fa6b9a3f61afb408bc4f376bc4ddb](https://github.com/LEOSCHUMY/home-assistant-vaillant-vsmart-NG/commit/46d03391a09fa6b9a3f61afb408bc4f376bc4ddb).
 - Source working tree modified at export: **no**.
-- Manifest version: `0.2.1`.
+- Manifest version: `0.2.2` (this does not mean a release has been published).
 - `distribution.json` records the source identity, requirements and generated file hashes.
 
 The verification workflow checks these hashes and manifest consistency; runtime regression tests run in the main source repository. A dirty export is a local preview, not evidence of an exact committed source snapshot.
