@@ -1,20 +1,20 @@
 {
   "source_repository": "LEOSCHUMY/home-assistant-vaillant-vsmart-NG",
-  "source_commit": "46d03391a09fa6b9a3f61afb408bc4f376bc4ddb",
+  "source_commit": "44825e462fb2ab3f9fc6577c3eedb18f69056610",
   "source_dirty": false,
   "status": "review_only_not_published",
   "domain": "vaillant_vsmart",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "requirements": [
-    "vaillant-netatmo-api-ng==0.4.0"
+    "vaillant-netatmo-api-ng==0.5.0"
   ],
   "files_sha256": {
     ".github/FUNDING.yml": "7a966984d5ff21a2c6ed6e3ea2412638bd0c79cf4082d3d59b9bc11c09070984",
     ".github/workflows/verify.yml": "482379a4009a02c5de66cfcaddd6ff97b663d32d17134e794a40a826a6306e7d",
     ".gitignore": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
-    "CHANGELOG.md": "306aec09273aaf8362b477f5be4674e64321b91c46b3e1ed3c7878a11415f48a",
+    "CHANGELOG.md": "09720c09a062ef78820fd0274c82a7c3d9efeddd64259b3a83da7eb61456a45b",
     "LICENSE": "cca51bb5b083a18a3430788c91c996a6eef5238f6a161d419e4ebaaa2b5aefb5",
-    "README.md": "af63c74ab982d9aba2ae4750f3f842ebb40f897d21ca4fd78512d99ef3a6e75f",
+    "README.md": "c91701f9c7db2346c5e0652b1e3e5ebe66db18add185fdd887fcd7513f2ef9ea",
     "custom_components/vaillant_vsmart/__init__.py": "87e6cfcc7e3c17447404184c9f1a321a74393f0d18966f5b6848b344d96d6b2f",
     "custom_components/vaillant_vsmart/boiler_status.py": "ff88f830b59919a7259957bec8c17ba143705b981cae21abfead94fb363a12c7",
     "custom_components/vaillant_vsmart/brand/icon.png": "839429f7fdea18abf0553916c206ff4134dd48a6b56a25b404b0ea2a7a3a1c4a",
@@ -25,7 +25,7 @@
     "custom_components/vaillant_vsmart/devices.py": "574480cbf9d2190a6c7738c159455c5078d0ff607f257648ad177a0c4922fa47",
     "custom_components/vaillant_vsmart/entity.py": "e65f65db9c6f80bcb34323b9424b5027d9cb75f30a21d76ff475eae8e7935a3b",
     "custom_components/vaillant_vsmart/home_targeting.py": "5b8e755dcbb197dd31667b4ba5a271fa64961eeb2eda3ec7453acae542e225e9",
-    "custom_components/vaillant_vsmart/manifest.json": "d4b1b8fb6c6fa1ad091011e504cc67d4a121778774d402d96828e40dd50d9b0a",
+    "custom_components/vaillant_vsmart/manifest.json": "5a0fcbd5c9f37dfec8f6853b786b16348e75aae94e527886f8b6824c3b6ab815",
     "custom_components/vaillant_vsmart/number.py": "03f7921cf99dc6cd230df0e5fe0b6d5a9d9dd63d4015dd56ae21d9e2ee1e33f8",
     "custom_components/vaillant_vsmart/room_setpoint.py": "48a4e65154da23b543161d546652f494b4d20c97c23b66d6617e14072b158e8d",
     "custom_components/vaillant_vsmart/room_temperature.py": "7de798460d33732bf0bfd0e4202905b2a2251971023d2e208d43687443295575",
@@ -38,7 +38,7 @@
     "custom_components/vaillant_vsmart/translations/fr.json": "7090cc52fbcad54f92a3f7925d3ba789fd074d6ae76f9a12bc800311be59c875",
     "custom_components/vaillant_vsmart/translations/hr.json": "a42e0739755c7610b56ad3e84507d62372c77d20fe8e95d2dddaa9f21b61ff50",
     "custom_components/vaillant_vsmart/translations/pl.json": "3a135efcede8ed5b302223a5e05e8c8657fe3b9415fef4211169396494513bf5",
-    "custom_components/vaillant_vsmart/water_heater.py": "483edcf7e394a9b34972e09a53301c0c90104fccde9266d1f736c96f9abda4f4",
+    "custom_components/vaillant_vsmart/water_heater.py": "7ba6908d6878047a799ce13305e9dbb670522efca7f76bec6c9f35a4933793ce",
     "custom_components/vaillant_vsmart/websockets.py": "60f1dd8e3576bb70c6739fce13369e0faabc3d85f1402dcb34464687f76e0f2f"
   }
 }
