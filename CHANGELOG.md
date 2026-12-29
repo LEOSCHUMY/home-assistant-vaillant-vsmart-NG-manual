@@ -1,5 +1,19 @@
 # Changelog — Home Assistant Vaillant vSMART NG
 
+## 0.3.0 — Shared vSMART and MiGo sensors
+
+- Distinguish thermostat and gateway connectivity in English and Italian. Existing entity IDs are preserved.
+- Fall back to the matching gateway in `homesdata` when `homestatus` omits a valid connectivity flag. This uses the existing refresh requests. Thanks to @FabioCamin8 for the fix in #49.
+- Translate battery state labels in Italian and English while preserving raw states and entity IDs.
+- Omit trailing .0 on whole Wi-Fi and RF readings and preserve fractional values.
+- Add read-only sensors and binary sensors for vSMART and MiGo: water pressure, boiler and eBus errors, reachability, room temperature and boiler status, battery state, heating power request, room humidity, signal strength and firmware. Each one is created only once the API reports its field, also after setup and without a reload. See [docs/MIGO.md](https://github.com/LEOSCHUMY/home-assistant-vaillant-vsmart-NG/blob/v0.3.0/docs/MIGO.md).
+- MiGo accounts also get the boiler mode, Away and scheduled hot water.
+- These entities add no cloud requests.
+- Use `vaillant-netatmo-api-ng==0.6.0` for both domains. After a read or write timeout or HTTP 5xx, check the device state before repeating a command. The cloud may already have applied it.
+- MiGo accounts send the MiGo app identifier with `homesdata`. vSMART requests are unchanged.
+- Existing entities keep their IDs, sources and behavior.
+- Thanks to [@FabioCamin8](https://github.com/FabioCamin8) for [#49](https://github.com/LEOSCHUMY/home-assistant-vaillant-vsmart-NG/pull/49) and the shared API client.
+
 ## 0.2.3 — Boiler operating modes
 
 - Fix water heater commands that the cloud accepted without changing the boiler's system mode. The integration now uses `setsystemmode` for winter, summer and frost protection.
